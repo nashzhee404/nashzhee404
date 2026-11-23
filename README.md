@@ -172,6 +172,5 @@ For testing requests, include scope, authorization, and objective. I only test w
 
 ![Profile views](https://komarev.com/ghpvc/?username=nashzhee404&color=00ffaa&style=flat-square)
 
-**Security, tooling, and systems.**
 
 </div>
