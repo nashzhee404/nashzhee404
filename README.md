@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Software%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani, penetration tester and software developer" />
 
-Penetration tester and software developer with 6+ years across web app pentesting, web development, CLI development, exploit development, and server management.
-
 [![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404)
 
 </div>
@@ -167,8 +165,6 @@ For testing requests, include scope, authorization, and objective. I only test w
 ---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=140&amp;section=footer" alt="Footer wave" />
 
 ![Profile views](https://komarev.com/ghpvc/?username=nashzhee404&color=00ffaa&style=flat-square)
 
