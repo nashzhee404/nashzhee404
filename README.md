@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Software%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani, penetration tester and software developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Web%20Developer%20%7C%20Software%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani - Penetration Tester | Web Developer | Software Developer" />
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404)
 
