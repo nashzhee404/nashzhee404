@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Web%20Developer%20%7C%20Software%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani - Penetration Tester | Web Developer | Software Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Software%20Developer%20%7C%20Web%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani - Penetration Tester | Software Developer | Web Developer" />
 
 
 [![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404)
@@ -13,11 +13,11 @@
 
 I'm Giovani, a penetration tester and software developer with over 6 years of experience across web app pentesting, web/software development, CLI development, exploit development, and system/server management. I work end-to-end: auditing applications for weaknesses, building the tools and fixes, and hardening the servers they run on.
 
-I like to build CLI programs. Most use Python, Go, and Bash. They are lightweight, low on CPU and memory, and fast. They use customized threads when needed. Builds work cross-platform, with specific builds only for macOS when needed.
+I like to build CLI programs. Most use Python, Go, and Bash. They are lightweight, low on CPU and memory, and fast. They use customized threads when needed. Builds are cross-platform, with macOS-specific builds when needed.
 
 ---
 
-## Tech and Stack
+## Tech Stack
 
 ### Languages
 
@@ -127,7 +127,17 @@ I build CLI encrypt/decrypt helpers, payload encode/decode utilities, license si
 
 ## Hosting and Environment
 
-GitHub for code, Gists for snippets, Pastebin for quick shares, Mega.nz for bulk sync, Telegram for alerts and delivery, Docker for isolated runs, VPS and web hosting for web deploys, Windows RDP for remote testing, local VMs for sandbox work.
+| Service or Setup | Use |
+| :--- | :--- |
+| GitHub | Code |
+| Gists | Snippets |
+| Pastebin | Quick shares |
+| Mega.nz | Bulk sync |
+| Telegram | Alerts and delivery |
+| Docker | Isolated runs |
+| VPS and web hosting | Web deploys |
+| Windows RDP | Remote testing |
+| Local VMs | Sandbox work |
 
 ---
 
@@ -135,9 +145,7 @@ GitHub for code, Gists for snippets, Pastebin for quick shares, Mega.nz for bulk
 
 <div align="center">
 
-<img width="420" src="https://github-readme-stats.vercel.app/api?username=nashzhee404&amp;show_icons=true&amp;bg_color=141321&amp;title_color=f8d847&amp;text_color=e6e4ea&amp;icon_color=f8d847&amp;border_color=2a1b3d&amp;hide_border=true" alt="GitHub stats for nashzhee404" />
-
-<img width="420" src="https://streak-stats.demolab.com?user=nashzhee404&amp;theme=radical&amp;hide_border=true" alt="GitHub contribution streak for nashzhee404" />
+<img src="https://github-stats-vercel-henna.vercel.app/api/card?user=nashzhee404" width="840" height="384" alt="GitHub stats for nashzhee404">
 
 </div>
 
@@ -149,7 +157,7 @@ GitHub for code, Gists for snippets, Pastebin for quick shares, Mega.nz for bulk
 
 For testing requests, include scope, authorization, and objective. I only test within authorized scope.
 
-[![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404)
+[![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404) [![Email](https://img.shields.io/badge/Email-nashzhee%proton.me-141321?style=for-the-badge&logo=protonmail&logoColor=ffffff)](mailto:nashzhee@proton.me)
 
 </div>
 
@@ -159,8 +167,6 @@ For testing requests, include scope, authorization, and objective. I only test w
 
 - I create CLI programs mostly in a VM or on a VPS
 - I like building websites, Mac apps, and CLI tools
-- I build CLI tools as cross-platform builds, plus specific builds only for macOS when needed
-- The programs I build are lightweight, low on CPU and memory, yet fast
 - I handle everything myself, from writing the code to testing and deployment
 
 ---
