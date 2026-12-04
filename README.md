@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Software%20Developer%20%7C%20Web%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani - Penetration Tester | Software Developer | Web Developer" />
-
+<img src="https://capsule-render-port.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Software%20Developer%20%7C%20Web%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani - Penetration Tester | Software Developer | Web Developer" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404)
 
@@ -157,7 +156,9 @@ I build CLI encrypt/decrypt helpers, payload encode/decode utilities, license si
 
 For testing requests, include scope, authorization, and objective. I only test within authorized scope.
 
-[![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404) [![Email](https://img.shields.io/badge/Email-nashzhee@proton.me-141321?style=for-the-badge&logo=protonmail&logoColor=ffffff)](mailto:nashzhee@proton.me)
+[![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404)
+
+[![Email](https://img.shields.io/badge/Email-nashzhee@proton.me-141321?style=for-the-badge&logo=protonmail&logoColor=ffffff)](mailto:nashzhee@proton.me)
 
 </div>
 
@@ -173,7 +174,7 @@ For testing requests, include scope, authorization, and objective. I only test w
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=nashzhee404&color=00ffaa&style=flat-square)
-
+<img src="https://profile-views-counter.vercel.app/ghpvc?username=nashzhee404&amp;color=00ffaa&amp;style=for-the-badge" alt="Profile views for nashzhee404" />
 
 </div>
+
